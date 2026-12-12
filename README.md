@@ -1,9 +1,9 @@
 <h1 align="center">Josuel Carvalho</h1>
 
-<p align="center"><strong>Desenvolvedor back-end</strong> · APIs, integrações e aplicações desktop</p>
+<p align="center"><strong>Desenvolvedor back-end</strong> · APIs, integrações e engenharia de IA</p>
 
 <p align="center">
-  <a href="#stack">Stack</a> · <a href="#projeto-em-destaque">Mirax</a> · <a href="#trajetória">Trajetória</a>
+  <a href="#stack">Stack</a> · <a href="#engenharia-e-arquitetura-de-ia">Engenharia de IA</a> · <a href="#projeto-em-destaque">Mirax</a> · <a href="#trajetória">Trajetória</a>
 </p>
 
 Há mais de 10 anos desenvolvo sistemas web, APIs e integrações. Comecei no suporte técnico e ainda sigo o mesmo método quando algo falha. Reproduzo o problema, avalio o impacto para quem usa o sistema e investigo a causa raiz.
@@ -36,6 +36,12 @@ No Mirax, combinei **Rust, egui e Wayland** para criar o editor e o overlay. Tam
 
 </details>
 
+## Engenharia e arquitetura de IA
+
+- **Arquitetura de IA** · Desenho fluxos que conectam modelos de IA, APIs e sistemas de negócio. Defino onde a IA entra no processo e como os resultados seguem para a próxima etapa.
+- **Engenharia de IA** · Integro recursos de IA a aplicações e serviços, preparando as entradas e tratando as respostas para uso no sistema.
+- **Automação de processos com IA** · Integro etapas de trabalho e automatizo tarefas repetitivas em fluxos que envolvem sistemas diferentes.
+
 ## Projeto em destaque
 
 ### [Mirax](https://github.com/JosuelCarvalho/mirax)
@@ -45,6 +51,16 @@ Mira personalizável para **Linux/Wayland**, com editor visual e atualizações 
 [Ver código](https://github.com/JosuelCarvalho/mirax) · [Ver versões](https://github.com/JosuelCarvalho/mirax/releases)
 
 ## Trajetória
+
+### Alpha STI · Desenvolvimento de software e engenharia de IA
+
+Contribuo para sistemas de gestão empresarial, com desenvolvimento de APIs e integrações entre aplicações web e desktop. Minha atuação inclui arquitetura de soluções com IA e automação de processos.
+
+- **Back-end e desktop** · Java, Spring Boot, C#, ASP.NET Core e WPF
+- **Front-end** · React e TypeScript
+- **Dados e entrega** · MySQL, PostgreSQL e Docker
+
+### Experiências anteriores
 
 - **Comerc Energia · Desenvolvedor back-end pleno** `2020–2026` — Desenvolvi APIs para o chatbot de atendimento e mantive microsserviços de compra, venda e troca de excedentes de energia entre unidades de clientes.
 - **Meeta Web · Suporte técnico e desenvolvimento full stack** `2014–2020` — Comecei como estagiário de TI, passei pelo suporte e desenvolvi sistemas sob medida em PHP, Laravel e JavaScript, com integrações a serviços externos.
