@@ -1,41 +1,51 @@
-# Josuel Carvalho
+<h1 align="center">Josuel Carvalho</h1>
 
-**Desenvolvedor back-end | PHP · TypeScript · Node.js**
+<p align="center"><strong>Desenvolvedor back-end</strong> · APIs, integrações e aplicações desktop</p>
 
-Há mais de 9 anos desenvolvo sistemas web, APIs e integrações. Comecei no suporte técnico e trouxe dessa experiência um hábito que guia meu trabalho até hoje. Quando algo falha, procuro reproduzir o problema, entender o impacto para o usuário e investigar a causa raiz.
+<p align="center">
+  <a href="#stack">Stack</a> · <a href="#projeto-em-destaque">Mirax</a> · <a href="#trajetória">Trajetória</a>
+</p>
 
-## Experiência profissional
+Há mais de 9 anos desenvolvo sistemas web, APIs e integrações. Comecei no suporte técnico e ainda sigo o mesmo método quando algo falha. Reproduzo o problema, avalio o impacto para quem usa o sistema e investigo a causa raiz.
 
-**Comerc Energia · Desenvolvedor back-end pleno**  
-_nov/2020 – abr/2026_
+## Stack
 
-- Trabalhei em sistemas de compra e venda de energia elétrica que permitiam aos clientes vender excedentes ou fazer operações de swap entre suas unidades.
-- Desenvolvi APIs que forneciam ao chatbot os dados necessários para responder aos clientes.
-- Mantive microsserviços com processamento assíncrono via AWS SQS e SNS e investiguei falhas em produção.
+**Back-end e integrações**
 
-**Meeta Web · De estagiário de TI a desenvolvedor full stack**  
-_set/2014 – abr/2020_
+![PHP](https://img.shields.io/badge/PHP-555E99?style=flat-square&logo=php&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-B72C23?style=flat-square&logo=laravel&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-286340?style=flat-square&logo=nodedotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-245DA2?style=flat-square&logo=typescript&logoColor=white)
 
-Passei pelo suporte técnico antes de assumir o desenvolvimento de aplicações web em 2016. Trabalhei diretamente com as necessidades dos clientes para criar sistemas sob medida em PHP, Laravel e JavaScript e integrar serviços externos.
+APIs REST, microsserviços e processamento assíncrono com **AWS SQS e SNS**. Usei essa base em sistemas de energia e em APIs que forneciam dados para atendimento por chatbot.
 
-## Tecnologias que utilizo
+**Dados, testes e entrega**
 
-| Área | Tecnologias |
-| --- | --- |
-| Back-end e integrações | PHP, Laravel, Node.js, TypeScript, Java, Spring Boot, APIs REST |
-| Front-end | JavaScript, React, Next.js, Vue, Tailwind CSS |
-| Dados e mensageria | PostgreSQL, MySQL, Redis, AWS SQS e SNS |
-| Entrega e qualidade | Git, Docker, GitHub Actions, PHPUnit, pytest, SonarQube, Snyk |
-| Desktop e automação | Rust, egui, JavaFX, C#, WPF, Python, FFmpeg |
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-315E7B?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-345E76?style=flat-square&logo=mysql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-A62931?style=flat-square&logo=redis&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-155A9C?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-1856A4?style=flat-square&logo=githubactions&logoColor=white)
+
+Containerizo aplicações, automatizo a publicação de versões e trabalho com Git, PHPUnit, pytest, SonarQube e Snyk.
+
+**Desktop e automação**
+
+![Rust](https://img.shields.io/badge/Rust-743A25?style=flat-square&logo=rust&logoColor=white) ![Wayland](https://img.shields.io/badge/Wayland-725500?style=flat-square&logo=wayland&logoColor=white) ![Python](https://img.shields.io/badge/Python-2A5B84?style=flat-square&logo=python&logoColor=white)
+
+No Mirax, combinei **Rust, egui e Wayland** para criar o editor e o overlay. Também desenvolvo automações de vídeo com **Python e FFmpeg**.
+
+<details>
+<summary><strong>Outras tecnologias que já usei em projetos</strong></summary>
+
+- **Interfaces web** · JavaScript, React, Next.js, Vue e Tailwind CSS
+- **Sistemas de gestão e aplicações desktop** · Java, Spring Boot, JavaFX, C# e WPF
+
+</details>
 
 ## Projeto em destaque
 
-### [Mirax](https://github.com/JosuelCarvalho/mirax) · Rust e Wayland
+### [Mirax](https://github.com/JosuelCarvalho/mirax)
 
-Desenvolvi um aplicativo para Linux que exibe uma mira personalizável sobre outras janelas. Um dos desafios foi manter a mira visível sem interceptar os cliques destinados ao aplicativo em uso. Para isso, separei o editor visual em egui da camada transparente que desenha a mira.
+Mira personalizável para **Linux/Wayland**, com editor visual e atualizações pelo próprio aplicativo. Separei o editor da camada transparente que desenha a mira para que os cliques continuem chegando à janela em uso. Automatizei a distribuição dos pacotes com GitHub Actions.
 
-Também automatizei a distribuição dos pacotes e integrei as atualizações ao próprio aplicativo.
+[Ver código](https://github.com/JosuelCarvalho/mirax) · [Ver versões](https://github.com/JosuelCarvalho/mirax/releases)
 
-[Explorar o código](https://github.com/JosuelCarvalho/mirax) · [Ver versões](https://github.com/JosuelCarvalho/mirax/releases)
+## Trajetória
 
-**Formação técnica** em Informática (2011–2012).
+- **Comerc Energia · Desenvolvedor back-end pleno** `2020–2026` — Desenvolvi APIs para o chatbot de atendimento e mantive microsserviços de compra, venda e troca de excedentes de energia entre unidades de clientes.
+- **Meeta Web · Suporte técnico e desenvolvimento full stack** `2014–2020` — Comecei como estagiário de TI, passei pelo suporte e desenvolvi sistemas sob medida em PHP, Laravel e JavaScript, com integrações a serviços externos.
+- **Formação técnica em Informática** `2011–2012`
