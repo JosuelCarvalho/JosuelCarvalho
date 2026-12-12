@@ -6,7 +6,7 @@
   <a href="#stack">Stack</a> · <a href="#projeto-em-destaque">Mirax</a> · <a href="#trajetória">Trajetória</a>
 </p>
 
-Há mais de 9 anos desenvolvo sistemas web, APIs e integrações. Comecei no suporte técnico e ainda sigo o mesmo método quando algo falha. Reproduzo o problema, avalio o impacto para quem usa o sistema e investigo a causa raiz.
+Há mais de 10 anos desenvolvo sistemas web, APIs e integrações. Comecei no suporte técnico e ainda sigo o mesmo método quando algo falha. Reproduzo o problema, avalio o impacto para quem usa o sistema e investigo a causa raiz.
 
 ## Stack
 
